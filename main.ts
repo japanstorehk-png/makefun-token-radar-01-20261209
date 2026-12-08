@@ -1,3 +1,4 @@
+BEGIN_MAIN_TS
 // Token-radar-01 entry (Node 22, stdlib only).
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -62,3 +63,4 @@ for (const name of shots) {
 writeFileSync(join(out, "dossier.json"), buildDossier(out, { text_max_bytes: TEXT_MAX_BYTES }));
 process.stdout.write(`token radar: ${snapshot.protocols.length} protocols, ${snapshot.watchlist.length} watchlist, ${board.length} rows\n`);
 process.stdout.write(`token radar: wrote ${out}/board.json, data.js, dashboard, screenshots, dossier.json\n`);
+END_MAIN_TS
